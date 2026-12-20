@@ -289,3 +289,15 @@ Interested in Data Science, Generative AI, and Agentic AI.
 ## 📄 License
 
 This project is developed for educational and portfolio purposes.
+
+
+## Application Screenshots
+
+### Citizen Dashboard
+![Citizen Dashboard](docs/screenshots/citizen_dashboard.png)
+
+### Staff Dashboard
+![Staff Dashboard](docs/screenshots/staff_dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](docs/screenshots/admin_dashboard.png)
