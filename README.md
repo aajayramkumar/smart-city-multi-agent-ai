@@ -57,6 +57,8 @@ The application uses LangGraph to coordinate specialized agents.
 The system uses controlled workflows and authenticated APIs for sensitive citizen and staff operations.
 
 
+
+```mermaid
 flowchart TD
     U["Citizens"] --> CD["Citizen Streamlit Dashboard"]
     S["Staff"] --> SD["Staff Streamlit Dashboard"]
@@ -87,6 +89,7 @@ flowchart TD
     LLM --> GRAPH
 
     API --> MW["Middleware: Logging, PII Protection & Error Handling"]
+```
 
 
 ## 🛠️ Technologies Used
