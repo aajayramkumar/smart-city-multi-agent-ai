@@ -56,6 +56,39 @@ The application uses LangGraph to coordinate specialized agents.
 
 The system uses controlled workflows and authenticated APIs for sensitive citizen and staff operations.
 
+
+flowchart TD
+    U["Citizens"] --> CD["Citizen Streamlit Dashboard"]
+    S["Staff"] --> SD["Staff Streamlit Dashboard"]
+    A["Admin"] --> AD["Admin Streamlit Dashboard"]
+
+    CD --> API["FastAPI Backend"]
+    SD --> API
+    AD --> API
+
+    API --> AUTH["Authentication & Authorization"]
+    AUTH --> DB[("PostgreSQL Database")]
+
+    API --> GRAPH["LangGraph Supervisor"]
+
+    GRAPH --> CA["Complaint Agent"]
+    GRAPH --> TA["Tracking Agent"]
+    GRAPH --> DA["Department Agent"]
+    GRAPH --> IA["Information Agent"]
+
+    CA --> TOOLS["Application Tools"]
+    TA --> TOOLS
+    DA --> TOOLS
+    IA --> TOOLS
+
+    TOOLS --> DB
+
+    GRAPH --> LLM["OpenRouter LLM"]
+    LLM --> GRAPH
+
+    API --> MW["Middleware: Logging, PII Protection & Error Handling"]
+
+
 ## 🛠️ Technologies Used
 
 | Category | Technologies |
