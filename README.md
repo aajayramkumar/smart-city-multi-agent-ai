@@ -314,3 +314,60 @@ This project is developed for educational and portfolio purposes.
 - **AI Integration:** Uses OpenRouter to connect with language models.
 - **Middleware:** Includes logging, PII protection, error handling and tool retry mechanisms.
 - **Interactive Dashboards:** Provides separate Streamlit interfaces for citizens, staff and administrators.
+
+
+
+## API Documentation
+
+The backend provides REST APIs through FastAPI.
+
+Interactive API documentation is available at:
+
+`http://127.0.0.1:8000/docs`
+
+### General APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Welcome message |
+| GET | `/health` | Check API health |
+| POST | `/chat` | Interact with the AI assistant |
+
+### Citizen APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/citizen/register` | Register a citizen |
+| POST | `/citizen/login` | Citizen login |
+| GET | `/citizen/me` | Get logged-in citizen details |
+| POST | `/citizen/complaints` | Register a complaint |
+| GET | `/citizen/complaints` | View personal complaints |
+| GET | `/citizen/complaints/{complaint_number}` | Track a complaint |
+
+### Staff APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/staff/login` | Staff login |
+| GET | `/staff/me` | Get staff profile |
+| GET | `/staff/complaints` | View department complaints |
+| GET | `/staff/complaints/{complaint_number}/history` | View complaint history |
+| PUT | `/staff/complaints/status` | Update complaint status |
+| GET | `/staff/dashboard/stats` | View department statistics |
+
+### Admin APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/admin/login` | Admin login |
+| GET | `/admin/me` | Get admin profile |
+| GET | `/admin/dashboard/stats` | View city-wide statistics |
+| GET | `/admin/departments` | View departments |
+| POST | `/admin/departments` | Create department |
+| PUT | `/admin/departments/{department_id}` | Update department |
+| PATCH | `/admin/departments/{department_id}/status` | Activate or deactivate department |
+| GET | `/admin/staff` | View staff |
+| POST | `/admin/staff` | Create staff account |
+| PUT | `/admin/staff/{staff_id}` | Update staff details |
+| PATCH | `/admin/staff/{staff_id}/status` | Activate or deactivate staff |
+| GET | `/admin/complaints` | View city-wide complaints |
