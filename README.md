@@ -301,3 +301,16 @@ This project is developed for educational and portfolio purposes.
 
 ### Admin Dashboard
 ![Admin Dashboard](docs/screenshots/admin_dashboard.png)
+
+
+## Project Highlights
+
+- **Multi-Agent Architecture:** Uses LangGraph Supervisor to coordinate specialized agents.
+- **Citizen Services:** Supports citizen registration, login, complaint submission and complaint tracking.
+- **Staff Management:** Allows authorized staff to view department complaints and update complaint statuses.
+- **Admin Management:** Supports staff and department management with city-wide monitoring.
+- **Database Integration:** Uses PostgreSQL and SQLAlchemy for persistent data storage.
+- **Authentication:** Implements JWT-based authentication and role-based access control.
+- **AI Integration:** Uses OpenRouter to connect with language models.
+- **Middleware:** Includes logging, PII protection, error handling and tool retry mechanisms.
+- **Interactive Dashboards:** Provides separate Streamlit interfaces for citizens, staff and administrators.
