@@ -1,0 +1,14 @@
+#fastAPI backend
+uvicorn app.api.main:app --reload
+
+# streamlit home page
+streamlit run app/frontend/streamlit_app.py
+
+#streamlit staff dashboard
+streamlit run app/frontend/staff_dashboard.py
+
+# streamlit admin dashboard
+streamlit run app/frontend/admin_dashboard.py
+
+# sql command 
+psql -U postgres -d smart_city_db
